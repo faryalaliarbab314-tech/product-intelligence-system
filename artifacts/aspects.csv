@@ -1,0 +1,13 @@
+aspect,mentions,reviews,mean_sentiment,pct_neg,pct_pos
+Battery & charging,6928,3901,0.1503,0.2071,0.4485
+Build & durability,3968,3170,0.1239,0.2765,0.4539
+Camera & video,7144,3226,0.2483,0.1373,0.5663
+Connectivity,12030,6125,0.1804,0.1667,0.4828
+Customer service & warranty,4127,3025,0.1082,0.2234,0.4061
+Fit & comfort,7834,5195,0.3686,0.134,0.7092
+Performance & speed,5200,3438,0.2103,0.1479,0.5113
+Price & value,10557,7384,0.3364,0.1309,0.6825
+Screen & display,7051,3875,0.2447,0.1465,0.5667
+Setup & ease of use,5977,4219,0.3259,0.1205,0.6783
+Shipping & packaging,2661,2092,0.2041,0.156,0.5047
+Sound quality,10270,4613,0.3006,0.1521,0.6345

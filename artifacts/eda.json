@@ -1,0 +1,42 @@
+{
+ "cleaning": {
+  "raw_rows": 30000,
+  "missing_text": 6,
+  "missing_title": 0,
+  "too_short(<3 words)": 270,
+  "duplicates_removed": 464,
+  "clean_rows": 29266
+ },
+ "n": 29266,
+ "avg_rating": 4.222237408597007,
+ "demo": false,
+ "rating_counts": {
+  "1": 2504.0,
+  "2": 1362.0,
+  "3": 2178.0,
+  "4": 4304.0,
+  "5": 18918.0
+ },
+ "label_counts": {
+  "positive": 23222.0,
+  "negative": 3866.0,
+  "neutral": 2178.0
+ },
+ "words_by_rating": {
+  "1": 66.6,
+  "2": 90.6,
+  "3": 91.5,
+  "4": 93.3,
+  "5": 58.9
+ },
+ "missing_raw": {
+  "rating": 0,
+  "title": 0,
+  "text": 0,
+  "parent_asin": 0,
+  "user_id": 0,
+  "timestamp": 0,
+  "helpful_vote": 0,
+  "verified_purchase": 0
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "models": [
+  {
+   "model": "Logistic Regression",
+   "accuracy": 0.8773488213187564,
+   "macro_f1": 0.6943600116312295,
+   "f1_negative": 0.7481389578163772,
+   "f1_neutral": 0.3878241262683202,
+   "f1_positive": 0.9471169508089912,
+   "seconds": 16.4
+  },
+  {
+   "model": "Linear SVM",
+   "accuracy": 0.8886231636487871,
+   "macro_f1": 0.6833338913982102,
+   "f1_negative": 0.7547408343868521,
+   "f1_neutral": 0.3438395415472779,
+   "f1_positive": 0.9514212982605006,
+   "seconds": 9.7
+  },
+  {
+   "model": "Complement Naive Bayes",
+   "accuracy": 0.8823026990092244,
+   "macro_f1": 0.626150512214408,
+   "f1_negative": 0.7468731387730793,
+   "f1_neutral": 0.18702290076335878,
+   "f1_positive": 0.9445554971067859,
+   "seconds": 8.4
+  },
+  {
+   "model": "Baseline: majority class",
+   "accuracy": 0.7934745473180731,
+   "macro_f1": 0.29494872527542304,
+   "f1_negative": 0.0,
+   "f1_neutral": 0.0,
+   "f1_positive": 0.8848461758262691,
+   "seconds": 0
+  },
+  {
+   "model": "Baseline: VADER rules (no training)",
+   "accuracy": 0.8131192347113085,
+   "macro_f1": 0.5283502218013664,
+   "f1_negative": 0.5591250854408749,
+   "f1_neutral": 0.12071330589849108,
+   "f1_positive": 0.905212274064733,
+   "seconds": 0
+  }
+ ],
+ "best": "Logistic Regression",
+ "test_rows": 5854,
+ "confusion": {
+  "labels": [
+   "negative",
+   "neutral",
+   "positive"
+  ],
+  "matrix": [
+   [
+    603,
+    106,
+    64
+   ],
+   [
+    125,
+    172,
+    139
+   ],
+   [
+    111,
+    173,
+    4361
+   ]
+  ]
+ },
+ "error_rate": 0.12265117868124359,
+ "high_conf_errors": 119,
+ "errors_where_vader_agrees_with_model": 0.34958217270194986
+}
